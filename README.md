@@ -4,7 +4,7 @@
 
 [![点击播放演示](demo/cover.jpg)](demo/demo.mp4)
 
-如果视频没有自动播放，点这里：[`demo/demo.mp4`](demo/demo.mp4)
+打开在线页面时会先自动播放这段 17 秒演示，右上角可以跳过；也可以点这里直接看 [`demo/demo.mp4`](demo/demo.mp4)。
 
 在线浏览：**https://velet-flower.github.io/starry-night/**
 
