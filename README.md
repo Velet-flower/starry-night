@@ -2,11 +2,13 @@
 
 > 不是把《星月夜》贴在一张画布上，而是用实时笔触把它重新搭出来，然后让你走进去。
 
-[![点击播放演示](demo/cover.jpg)](demo/demo.mp4)
+> **▶ 在线看（进入自动播放 17 秒演示）**：https://velet-flower.github.io/starry-night/
 
-打开在线页面时会先自动播放这段 17 秒演示，右上角可以跳过；也可以点这里直接看 [`demo/demo.mp4`](demo/demo.mp4)。
+[![点击进入在线页面](demo/cover.jpg)](https://velet-flower.github.io/starry-night/)
 
-在线浏览：**https://velet-flower.github.io/starry-night/**
+打开在线页面会自动播放这段 17 秒演示，右上角可以跳过，右下角直接进入画中。
+
+GitHub 的文件页不能直接预览 7 MB 的 mp4，点封面或上面的在线地址即可播放；`demo/demo.mp4` 只是源文件。
 
 ---
 
